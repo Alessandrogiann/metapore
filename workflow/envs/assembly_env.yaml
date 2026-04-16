@@ -1,0 +1,9 @@
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - flye=2.9.6
+  - prodigal=2.6.3
+  - python=3.12
+  - pandas=3.0.2

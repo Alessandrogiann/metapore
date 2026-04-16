@@ -1,0 +1,20 @@
+hmm_name	class	domain_cutoff	sequence_cutoff	expected_len	description
+Aerolysin	pore	24.3	24.3	365	Aerolysin family pores
+CsgF	pore	25.8	25.8	132	Type VIII secretion system (T8SS), CsgF protein
+CsgG	pore	20.8	20.8	236	Curli production assembly/transport component CsgG
+Epsilon_toxin	pore			328	Epsilon toxin B
+PRK10044.1	pore	803	803	726	Ferrichrome porin FhuA
+PTHR40388.orig.30.pir	pore			190	Actinoporin family pore forming toxin
+SPP1_portal	pore	25.5	25.5	419	Phage portal protein, SPP1 Gp6-like
+type_II_gspD	pore	351.35	351.35	600	type II secretion system secretin GspD
+HlyE	pore	25	25	333	Hemolysin E family pores
+hlyII	pore	245.6	245.6	313	beta-channel forming cytolysin
+MspA	pore	22.9	22.9	179	Mycobacterium porin
+Porin_OmpG_1_2	pore	23	23	295	OMPG-porin 1 family
+MACPF	pore	21.5	21.5	213	MAC/Perforin family
+Aegerolysin	pore	22	22	131	Aegerolysin family
+Head-tail_con	pore	27	27	489	T37 Bacteriophage head to tail connecting protein
+alph_xenorhab_A	pore	125	125	339	Alpha-xenorhabdolysin family binary toxin subunit A
+alph_xenorhab_B	pore	40	40	223	Alpha-xenorhabdolysin family binary toxin subunit B
+clpX	motor	370.75	370.75	414	ATP-dependent protease ATP-binding subunit ClpX
+helicase_Hel308	motor	1200	1200	704	ATP-dependent DNA helicase Hel308

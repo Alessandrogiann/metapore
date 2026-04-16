@@ -1,0 +1,36 @@
+configfile: "config/config.yaml"
+
+include: "rules/common.smk"
+include: "rules/preprocess.smk"
+include: "rules/screen.smk"
+include: "rules/cluster.smk"
+include: "rules/assemble.smk"
+include: "rules/annotate.smk"
+include: "rules/report.smk"
+
+rule all:
+    input:
+        expand(report_dir("{sample}") + "/{sample}.annotated_target_hits.csv", sample=SAMPLES),
+        expand(report_dir("{sample}") + "/{sample}.candidate_proteins.faa", sample=SAMPLES),
+        expand(str(Path(sample_dir("{sample}")) / "01_qc" / "fastqc" / "{sample}.cleaned_fastqc.html"), sample=SAMPLES)
+
+rule qc_all:
+    input:
+        expand(cleaned_reads_path("{sample}"), sample=SAMPLES),
+        expand(str(Path(sample_dir("{sample}")) / "01_qc" / "fastqc" / "{sample}.cleaned_fastqc.html"), sample=SAMPLES)
+
+rule screen_all:
+    input:
+        expand(initial_hits_tsv_path("{sample}"), sample=SAMPLES),
+        expand(family_manifest_path("{sample}"), sample=SAMPLES)
+
+rule assembly_all:
+    input:
+        expand(assembly_manifest_path("{sample}"), sample=SAMPLES)
+
+rule report_all:
+    input:
+        expand(report_dir("{sample}") + "/{sample}.annotated_target_hits.csv", sample=SAMPLES),
+        expand(report_dir("{sample}") + "/{sample}.correct_targets.csv", sample=SAMPLES),
+        expand(report_dir("{sample}") + "/{sample}.putative_pores.csv", sample=SAMPLES),
+        expand(report_dir("{sample}") + "/{sample}.candidate_proteins.faa", sample=SAMPLES)

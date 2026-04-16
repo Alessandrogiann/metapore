@@ -1,0 +1,3 @@
+resources/test.fastq
+resources/test.bam
+.snakemake

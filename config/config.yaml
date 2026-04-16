@@ -1,0 +1,28 @@
+samplesheet: config/samples.csv
+models_table: config/models.tsv
+hmm_dir: resources/hmm_models
+
+# Download / processing thread settings
+chopper_threads: 32      # threads for chopper
+hmmer_threads: 32        # threads for hmmsearch
+samtools_threads: 16      # threads for samtools
+prodigal_threads: 32     # threads for prodigal
+mmseqs_threads: 32       # threads for mmseqs2
+
+# Chopper filtering defaults (can be overridden in config)
+min_qual: 10             # minimum average quality score for chopper filtering
+min_length: 500          # minimum read length for chopper filtering
+
+initial_domE: 1e-3
+initial_seqE: 1e-3
+initial_min_domain_score: 0
+
+final_domE: 1e-5
+putative_fraction_of_cutoff: 0.60
+minimum_putative_score: 12
+length_ratio_min: 0.70
+length_ratio_max: 1.35
+
+mmseqs_min_seq_id: 0.50
+mmseqs_cov: 0.80
+min_cluster_reads: 10

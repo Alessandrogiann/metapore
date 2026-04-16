@@ -1,0 +1,8 @@
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - mmseqs2=17.b804f
+  - python=3.12
+  - pandas=3.0.2

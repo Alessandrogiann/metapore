@@ -1,0 +1,2 @@
+sample_id,reads_path,sequencing_platform,scan_motors,scan_pores
+sample1,raw_data.fastq,pacbio,true,false

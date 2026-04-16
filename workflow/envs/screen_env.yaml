@@ -1,0 +1,10 @@
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - hmmer=3.4
+  - seqtk=1.5
+  - emboss=6.6.0
+  - python=3.12
+  - pandas=3.0.2
