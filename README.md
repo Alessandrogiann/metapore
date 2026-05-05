@@ -167,4 +167,5 @@ If you use MetaPore in published work, please cite this repository and the softw
 ## Contact
 
 Author: Alessandro Giannini  
+Contact: a.giannini@student.rug.nl
 Project status: active development
